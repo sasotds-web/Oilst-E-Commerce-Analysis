@@ -1,0 +1,10 @@
+---
+title: "R Notebook"
+output: html_notebook
+author: "Paula Sasot"
+date: "10/11/2026"
+---
+
+# Introduction
+In this notebook we'll review the Data Cleaning and preparations. As we have 10 .csv about to pop in.
+
