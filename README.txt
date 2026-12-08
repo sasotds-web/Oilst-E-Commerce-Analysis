@@ -1,25 +1,81 @@
-# Olist E-Commerce Analysis
+Olist E-Commerce Analysis
 
-## Context
+Context
 Olist is a Brazilian e-commerce marketplace. In this project I act as the
 analyst who reports to management on sales, customers and operations
 (~100k orders, 2016-2018).
 
-## Business questions
-1. Which product categories and states drive most of the revenue, and is it growing?
-2. What share of customers buy more than once, and when do they stop coming back?
-3. Do late deliveries lead to worse review scores?
 
-## KPIs
-Revenue · Orders · AOV · Repeat rate · Delivery delay · Review score
+Business questions
+
+SALES PERFORMANCE - Commercial Analysis
+
+1 - How has Olist's revenue evolved over time? Is the business growing?
+2 - Which product categories generate the most revenue?
+3 - Which Brazilian states contribute most to Olist's revenue?
+
+CUSTOMER RETENTION - Customer Analytics
+
+4 - What percentage of customers make repeat purchases?
+5 - How long does it take customers to make another purchase?
+6 - How does customer retention evolve over time after the first purchase?
+
+DELIVERY & CUSTOMER SATISFACTION - Operational Analysis
+
+7 - How reliably does Olist deliver orders within the estimated delivery date?
+8 - How do delivery delays relate to customer review scores?
+9 - Which Brazilian states expirince the worst delivery performance?
+
+KPIs needed for each section -
+1) Total Revenue, Revenue Growth Percentage and Total Orders
+2) Revenue by Category, Category Revenue Share Percentage
+3) Revenue by State, Geographic Revenue Share Percentage
+4) Repeat Purchase Rate, One-Time Customer Rate
+5) Average Days Between Purchases, Average Orders per Customer
+6) Cohort Retention Rate, Monthly Customer Retention Percentage
+7) On-Time Delivery Rate, Late Delivery Rate
+8) Average Review Score, Review Score by Delivery Status
+9) Average Delivery Delay, Late Delivery Rate by State
+
+Conclusion Questions Per Dashboard Page
+
+Sales: Which category or state represents the strongest growth opportunity?
+Retention: Is Oilst overly dependent on acquiring new customers rather than retaining existing ones?
+Operations: Should Olist prioritise improving delivery performance in particular states?
 
 ## Tools
-R (tidyverse) for the data audit · Power BI for the model and dashboard
+Power BI for the model and dashboard
 
 ## Status
-- [x] Project folder and raw data
-- [ ] Data audit (R notebook) (Cleaning)
-- [ ] Power BI: import tables and build the model
-- [ ] DAX measures for the KPIs
-- [ ] Dashboard (4 pages)
-- [ ] Case study: findings and recommendations
+1. Preparation
+[x] Identify and inspect all dataset tables
+[x] Define business questions and KPI definitions
+[ ] Import the necessary CSV files
+
+2. Data preparation
+[ ] Clean data types and missing values
+[ ] Remove unnecessary columns and duplicates where appropriate
+[ ] Document Power Query transformations
+
+3. Data modelling
+[ ] Build the fact and dimension tables
+[ ] Create and validate relationships
+[ ] Create a dedicated date table
+
+4. DAX
+[ ] Create revenue, order and customer measures
+[ ] Create delivery and review measures
+[ ] Validate calculations against SQL
+
+5. Dashboard
+[ ] Build executive overview
+[ ] Build sales and product analysis
+[ ] Build customer and geographic analysis
+[ ] Build logistics analysis
+[ ] Add slicers and navigation
+
+6. Publication
+[ ] Write analytical findings and recommendations
+[ ] Take dashboard screenshots
+[ ] Write a professional README
+[ ] Publish the project on GitHub
