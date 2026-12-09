@@ -43,14 +43,22 @@ Sales: Which category or state represents the strongest growth opportunity?
 Retention: Is Oilst overly dependent on acquiring new customers rather than retaining existing ones?
 Operations: Should Olist prioritise improving delivery performance in particular states?
 
-## Tools
+Tools
+
 Power BI for the model and dashboard
 
-## Status
+Documentation:
+
+1 - For the Orders dataser, I've created a new columna (delivery_data_quality) which identifies the type of the row according to its documentation values. A text Column with the types ("OK", "Not delivered yet", "Missing delivery date", "Missing customer date", "Missing Carrier date", "Missing approval but delivered" and "Inconsistent row") Inconsistent row is detected when arrival dates are before the date when the order was stated, or when customer date is before delivery date.
+
+2 - 
+
+Status
+
 1. Preparation
 [x] Identify and inspect all dataset tables
 [x] Define business questions and KPI definitions
-[ ] Import the necessary CSV files
+[x] Import the necessary CSV files
 
 2. Data preparation
 [ ] Clean data types and missing values
