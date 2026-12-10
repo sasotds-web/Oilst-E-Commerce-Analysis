@@ -61,6 +61,7 @@ PREPARATION
 DATA PREPARATION
 5 - I might have to create a new dim geolocation table that gives an average latitude and longitude per zip code to establish a 1:many relation to other tables in the schema.
 
+6 - Ceated a validation table outside the schema to velidate the relations according to the number of lost rows.
 Status
 
 1. Preparation
@@ -75,8 +76,8 @@ Status
 
 3. Data modelling
 [x] Build the fact and dimension tables
-[ ] Create and validate relationships
-[ ] Create a dedicated date table
+[x] Create and validate relationships
+[x] Create a dedicated date table
 
 4. DAX
 [ ] Create revenue, order and customer measures
