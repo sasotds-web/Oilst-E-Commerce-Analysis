@@ -52,14 +52,14 @@ Documentation:
 PREPARATION
 1 - For the Orders dataset, I've created a new columna (delivery_data_quality) which identifies the type of the row according to its documentation values. A text Column with the types ("OK", "Not delivered yet", "Missing delivery date", "Missing customer date", "Missing Carrier date", "Missing approval but delivered" and "Inconsistent row") Inconsistent row is detected when arrival dates are before the date when the order was stated, or when customer date is before delivery date.
 
-2 - For Geolocation Dataset, I've converted the longitude and latitude integers into readable location quantities (losing some exactitude). Plus I've corrected mistakes in city names.
+2 - For Geolocation Dataset, I've corrected mistakes in city names. I've also changes longitude and latitude into readable quantities ready to use.
 
 3 - Added a column to verify reviews consistency (valid_timestamp) with values ("Insustanciable" and "Verosimil").
 
 4 - I changed name category from null to unknown when needed in products dataset. And refines mistakes in city names from Sellers dataset.
 
 DATA PREPARATION
-5 - I might have to créate a new dim geolocation table that gives an average latitude and longitude per zip code to establish a 1:many relation to other tables in the schema.
+5 - I might have to create a new dim geolocation table that gives an average latitude and longitude per zip code to establish a 1:many relation to other tables in the schema.
 
 Status
 
